@@ -1,0 +1,231 @@
+<!DOCTYPE html><html lang="zh-Hant-TW" data-theme="dark" data-spoiler="hide" data-diff="nor"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>異常狀態一覽｜正邪幻想史 BLACK/MATRIX CROSS 攻略百科</title><meta name="description" content="睡眠、中毒、麻痺、凍結、石化與能力升降的效果、持續時間、解法與防法。"><link rel="icon" href="/black-matrix-cross-guide/favicon.svg" type="image/svg+xml"><script>
+(function(){var h=document.documentElement,g=function(k){try{return localStorage.getItem('bmx.'+k)}catch(e){return null}};
+h.dataset.theme=g('theme')||'dark';h.dataset.spoiler=g('spoiler')||'hide';h.dataset.diff=g('diff')||'nor';h.dataset.master=g('master')||''})();
+</script><link rel="stylesheet" href="/black-matrix-cross-guide/_astro/Base.CbOK8Hmf.css"></head> <body data-base="/black-matrix-cross-guide/"> <a class="skip" href="#main">跳到內容</a> <header class="top"><div class="in"> <a class="brand" href="/black-matrix-cross-guide/"><b>正邪幻想史</b><span>BLACK<i>/</i>MATRIX CROSS</span></a> <nav aria-label="主選單"><a href="/black-matrix-cross-guide/beginner/">新手入門</a><a href="/black-matrix-cross-guide/walkthrough/">流程攻略</a><a href="/black-matrix-cross-guide/system/" aria-current="page">系統解說</a><a href="/black-matrix-cross-guide/characters/">角色</a><a href="/black-matrix-cross-guide/database/">圖鑑</a><a href="/black-matrix-cross-guide/routes/">分支與結局</a><a href="/black-matrix-cross-guide/world/">世界觀</a></nav> <span class="sp1"></span> <button class="btn" type="button" data-open="search">搜尋</button> <button class="btn" type="button" data-open="settings">設定</button> <button class="btn menu-btn" type="button" data-open="menu">選單</button> </div></header> <div class="wrap side"> <aside class="sidebar" aria-label="本區目錄"><h2>系統解說</h2><ul><li><a href="/black-matrix-cross-guide/system/turn/">回合與行動力</a></li><li><a href="/black-matrix-cross-guide/system/combat/">傷害計算</a></li><li><a href="/black-matrix-cross-guide/system/magic/">魔法與律動</a></li><li><a href="/black-matrix-cross-guide/system/status/" aria-current="page">異常狀態一覽</a></li><li><a href="/black-matrix-cross-guide/system/latent/">潛在能力與三種「血」</a></li><li><a href="/black-matrix-cross-guide/system/swap/">武器交換</a></li><li><a href="/black-matrix-cross-guide/system/growth/">升級與成長</a></li><li><a href="/black-matrix-cross-guide/system/rank/">評價</a></li><li><a href="/black-matrix-cross-guide/system/death/">陣亡與消滅</a></li><li><a href="/black-matrix-cross-guide/system/armor/">鎧召喚的用法</a></li><li><a href="/black-matrix-cross-guide/system/free/">自由戰鬥</a></li><li><a href="/black-matrix-cross-guide/system/difficulty/">難度差異</a></li></ul></aside> <main id="main"> <p class="crumb"><a href="/black-matrix-cross-guide/">首頁</a> › <a href="/black-matrix-cross-guide/system/">系統解說</a></p>  <h1>異常狀態一覽</h1> <p class="lead">睡眠、中毒、麻痺、凍結、石化與能力升降的效果、持續時間、解法與防法。</p> <ul class="chips" aria-label="本頁目錄"><li><a href="#效果總表">效果總表</a></li><li><a href="#該用哪一種">該用哪一種</a></li><li><a href="#重複施放時">重複施放時</a></li><li><a href="#怎麼治">怎麼治</a></li><li><a href="#怎麼防">怎麼防</a></li><li><a href="#成功率">成功率</a></li><li><a href="#其他戰鬥效果">其他戰鬥效果</a></li></ul> <div class="prose"><p>狀態以 CT 計時，不是回合。<strong>同一個單位同時只會有一種異常狀態</strong>，較重的會蓋掉較輕的。</p>
+<h2 id="效果總表">效果總表</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>狀態</th>
+<th>效果</th>
+<th>魔法</th>
+<th>潛在能力</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>睡眠</td>
+<td>完全無法行動。<strong>受到攻擊就會醒</strong></td>
+<td><a href="/black-matrix-cross-guide/magic/#m12" class="ref ref-magic">睡魔</a>，40 CT</td>
+<td><a href="/black-matrix-cross-guide/latents/#l20" class="ref ref-sweapon">古辛</a>，24 CT</td>
+</tr>
+<tr>
+<td>中毒</td>
+<td>每 4 CT 失去最大 HP 的 1/15</td>
+<td><a href="/black-matrix-cross-guide/magic/#m11" class="ref ref-magic">毒雲術</a>，40 CT</td>
+<td><a href="/black-matrix-cross-guide/latents/#l21" class="ref ref-sweapon">西斯勞</a>，24 CT</td>
+</tr>
+<tr>
+<td>麻痺</td>
+<td><strong>行動力少 1</strong>，每回合只能移動或攻擊其中一項。受到的物理傷害 ×1.15</td>
+<td><a href="/black-matrix-cross-guide/magic/#m10" class="ref ref-magic">麻痺骷髏</a>，24 CT</td>
+<td><a href="/black-matrix-cross-guide/latents/#l22" class="ref ref-sweapon">澤爾納</a>，24 CT</td>
+</tr>
+<tr>
+<td>凍結</td>
+<td>BP 凍結，不能用魔法、潛在能力、蓄血與鎧召喚 <span class="conf conf-Am">依程式分析</span></td>
+<td><a href="/black-matrix-cross-guide/magic/#m9" class="ref ref-magic">血之詛咒</a>，40 CT</td>
+<td><a href="/black-matrix-cross-guide/latents/#l23" class="ref ref-sweapon">沙克斯</a>，24 CT</td>
+</tr>
+<tr>
+<td>石化</td>
+<td>完全無法行動，但<strong>武器攻擊的傷害變成 0</strong></td>
+<td><a href="/black-matrix-cross-guide/magic/#m8" class="ref ref-magic">石化魔咒</a>，18 CT</td>
+<td><a href="/black-matrix-cross-guide/latents/#l24" class="ref ref-sweapon">巴瓦尼</a>，12 CT</td>
+</tr>
+<tr>
+<td>能力下降</td>
+<td>STR、INT、VIT、DEX ×0.75 <span class="conf conf-Am">依程式分析</span></td>
+<td><a href="/black-matrix-cross-guide/magic/#m14" class="ref ref-magic">衰弱幽靈</a>，40 CT</td>
+<td>—</td>
+</tr>
+<tr>
+<td>能力提升</td>
+<td>STR、INT、VIT、DEX ×1.25 <span class="conf conf-Am">依程式分析</span></td>
+<td><a href="/black-matrix-cross-guide/magic/#m13" class="ref ref-magic">星界之力</a>，40 CT</td>
+<td>—</td>
+</tr>
+</tbody></table></div>
+<ul>
+<li>睡眠、麻痺、石化時，<strong>防禦型與迴避型都不生效</strong>，也不能擋路（沒有<a href="/black-matrix-cross-guide/system/turn/">控制區域</a>）。<span class="conf conf-Am">依程式分析</span></li>
+<li>陣亡會清除所有狀態。中毒也可能致死。<span class="conf conf-Am">依程式分析</span></li>
+<li>凍結只封住要消耗 BP 的能力，常駐型的潛在能力照常有效。<span class="conf conf-Am">依程式分析</span></li>
+</ul>
+<h2 id="該用哪一種">該用哪一種</h2>
+<ul>
+<li><strong>想拖住強敵</strong>：用睡眠。40 CT 最久，但全隊都不能打他，先去清其他敵人。</li>
+<li><strong>想圍攻首領</strong>：用麻痺。攻擊不會解除，他每回合只剩一個動作，也不能防禦或迴避。</li>
+<li><strong>對付術士</strong>：用凍結。40 CT 內不能施法。</li>
+<li><strong>對付 HP 高的敵人</strong>：用中毒。<a href="/black-matrix-cross-guide/magic/#m11" class="ref ref-magic">毒雲術</a>從頭到尾會扣 10 次，合計約最大 HP 的三分之二；<a href="/black-matrix-cross-guide/latents/#l21" class="ref ref-sweapon">西斯勞</a>扣 6 次，約四成。<span class="conf conf-Am">依程式分析</span></li>
+<li><strong>石化的敵人不要用武器打</strong>，傷害是 0。攻擊魔法與鎧召喚仍然有效。<span class="conf conf-Am">依程式分析</span></li>
+</ul>
+<h2 id="重複施放時">重複施放時</h2>
+<p>輕重順序是：<strong>石化 ＞ 凍結 ＞ 麻痺 ＞ 中毒 ＞ 睡眠 ＞ 能力下降 ＞ 能力提升</strong>。</p>
+<ul>
+<li>只有<strong>比目前更重</strong>的狀態才會蓋上去。例如對麻痺的敵人下毒不會成功，對中毒的敵人施放麻痺則會取代中毒。</li>
+<li>已經有同一種狀態時，再施放也不會延長時間。</li>
+<li><a href="/black-matrix-cross-guide/magic/#m13" class="ref ref-magic">星界之力</a>只對沒有任何狀態的單位有效。之後中了任何異常狀態，提升效果就會消失。</li>
+<li>會解除睡眠的有武器攻擊、攻擊魔法、鎧召喚與<a href="/black-matrix-cross-guide/magic/#m16" class="ref ref-magic">巫妖</a>。以潛在能力攻擊睡著的敵人，會先打醒他，再判定新的狀態。</li>
+</ul>
+<h2 id="怎麼治">怎麼治</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>方法</th>
+<th>解除的狀態</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="/black-matrix-cross-guide/items/#a55" class="ref ref-armor">藍色解藥</a></td>
+<td>睡眠、中毒、能力下降</td>
+</tr>
+<tr>
+<td><a href="/black-matrix-cross-guide/items/#a56" class="ref ref-armor">黃色解藥</a></td>
+<td>麻痺、凍結、石化</td>
+</tr>
+<tr>
+<td><a href="/black-matrix-cross-guide/items/#a57" class="ref ref-armor">彩虹解藥</a></td>
+<td>全部</td>
+</tr>
+<tr>
+<td><a href="/black-matrix-cross-guide/magic/#m3" class="ref ref-magic">淨化之光</a></td>
+<td>全部，範圍 1 格</td>
+</tr>
+</tbody></table></div>
+<ul>
+<li><a href="/black-matrix-cross-guide/items/#a55" class="ref ref-armor">藍色解藥</a>、<a href="/black-matrix-cross-guide/items/#a57" class="ref ref-armor">彩虹解藥</a>與<a href="/black-matrix-cross-guide/magic/#m3" class="ref ref-magic">淨化之光</a>會<strong>連能力提升一起消掉</strong>。</li>
+<li>身上有<a href="/black-matrix-cross-guide/magic/#m17" class="ref ref-magic">靈盾術</a>、<a href="/black-matrix-cross-guide/latents/#l32" class="ref ref-sweapon">馬勒布蘭克</a>或<a href="/black-matrix-cross-guide/latents/#l33" class="ref ref-sweapon">圖奇法特</a>的效果時，<a href="/black-matrix-cross-guide/magic/#m3" class="ref ref-magic">淨化之光</a>與恢復魔法也會被擋下，並用掉那一次抵擋。<span class="conf conf-Am">依程式分析</span></li>
+<li>想拿 S 評價也可以放心用解藥，只有恢復 HP 的道具會扣分。見<a href="/black-matrix-cross-guide/system/rank/">評價</a>。</li>
+</ul>
+<h2 id="怎麼防">怎麼防</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>飾品</th>
+<th>防止的狀態</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="/black-matrix-cross-guide/accessories/#a87" class="ref ref-armor">黑瑪瑙徽章</a></td>
+<td>睡眠</td>
+</tr>
+<tr>
+<td><a href="/black-matrix-cross-guide/accessories/#a88" class="ref ref-armor">蛋白石徽章</a></td>
+<td>中毒</td>
+</tr>
+<tr>
+<td><a href="/black-matrix-cross-guide/accessories/#a89" class="ref ref-armor">祖母綠徽章</a></td>
+<td>麻痺</td>
+</tr>
+<tr>
+<td><a href="/black-matrix-cross-guide/accessories/#a90" class="ref ref-armor">藍寶石徽章</a></td>
+<td>凍結</td>
+</tr>
+<tr>
+<td><a href="/black-matrix-cross-guide/accessories/#a91" class="ref ref-armor">珍珠徽章</a></td>
+<td>石化</td>
+</tr>
+<tr>
+<td><a href="/black-matrix-cross-guide/accessories/#a92" class="ref ref-armor">石榴石徽章</a></td>
+<td>睡眠、中毒</td>
+</tr>
+<tr>
+<td><a href="/black-matrix-cross-guide/accessories/#a93" class="ref ref-armor">黃玉徽章</a></td>
+<td>麻痺、凍結、石化</td>
+</tr>
+<tr>
+<td><a href="/black-matrix-cross-guide/accessories/#a94" class="ref ref-armor">白金徽章</a></td>
+<td>以上五種全部</td>
+</tr>
+</tbody></table></div>
+<ul>
+<li>沒有飾品能防止能力下降。</li>
+<li><a href="/black-matrix-cross-guide/magic/#m17" class="ref ref-magic">靈盾術</a>、<a href="/black-matrix-cross-guide/latents/#l32" class="ref ref-sweapon">馬勒布蘭克</a>與<a href="/black-matrix-cross-guide/latents/#l33" class="ref ref-sweapon">圖奇法特</a>可以擋下一次異常狀態魔法，但擋不住潛在能力附加的狀態。<span class="conf conf-Am">依程式分析</span></li>
+<li>殭屍不會中任何異常狀態。<span class="conf conf-Am">依程式分析</span></li>
+<li>敵人也會戴徽章，施放前先看對方的飾品。取得方式見<a href="/black-matrix-cross-guide/accessories/">飾品圖鑑</a>。</li>
+</ul>
+<h2 id="成功率">成功率</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>來源</th>
+<th>成功率</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>魔法</td>
+<td>X ÷（X＋對方 DEX），X＝自己的 DEX × <a href="/black-matrix-cross-guide/system/magic/">律動</a>倍率</td>
+</tr>
+<tr>
+<td>潛在能力</td>
+<td>X ÷（X＋對方 DEX），X＝自己的 STR＋DEX</td>
+</tr>
+</tbody></table></div>
+<ul>
+<li>五種狀態的機率相同，<strong>與 INT、魔法威力無關</strong>。DEX 高的人最適合施放。</li>
+<li>雙方 DEX 相同時，魔法在律動 1.00 是 50%，2.00 是 66%，0.50 是 33%。</li>
+<li>雙方都要先乘上熟練度加成：1＋（INT 熟練度＋DEX 熟練度）÷ 512。</li>
+<li>鎧召喚的下位召喚也可能附加狀態，成功率＝發動者等級 ÷（對方等級＋目前章節）。<span class="conf conf-Am">依程式分析</span></li>
+</ul>
+<h2 id="其他戰鬥效果">其他戰鬥效果</h2>
+<p>這些效果與異常狀態分開計算，可以同時存在，<strong>解藥與<a href="/black-matrix-cross-guide/magic/#m3" class="ref ref-magic">淨化之光</a>都解不掉</strong>，只能等時間結束。<span class="conf conf-Am">依程式分析</span></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>效果</th>
+<th>來源</th>
+<th>持續</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>STR ×0.6</td>
+<td><a href="/black-matrix-cross-guide/latents/#l29" class="ref ref-sweapon">穆爾穆爾</a></td>
+<td>24 CT</td>
+</tr>
+<tr>
+<td>INT ×0.6</td>
+<td><a href="/black-matrix-cross-guide/latents/#l30" class="ref ref-sweapon">巴拉特隆</a></td>
+<td>24 CT</td>
+</tr>
+<tr>
+<td>失去控制區域</td>
+<td><a href="/black-matrix-cross-guide/latents/#l28" class="ref ref-sweapon">丹塔利翁</a></td>
+<td>24 CT</td>
+</tr>
+<tr>
+<td>抵擋一次物理攻擊</td>
+<td><a href="/black-matrix-cross-guide/latents/#l31" class="ref ref-sweapon">巴爾曼</a></td>
+<td>24 CT</td>
+</tr>
+<tr>
+<td>抵擋一次魔法</td>
+<td><a href="/black-matrix-cross-guide/magic/#m17" class="ref ref-magic">靈盾術</a></td>
+<td>40 CT</td>
+</tr>
+<tr>
+<td>抵擋一次魔法</td>
+<td><a href="/black-matrix-cross-guide/latents/#l32" class="ref ref-sweapon">馬勒布蘭克</a></td>
+<td>24 CT</td>
+</tr>
+<tr>
+<td>抵擋一次物理攻擊或魔法</td>
+<td><a href="/black-matrix-cross-guide/latents/#l33" class="ref ref-sweapon">圖奇法特</a></td>
+<td>24 CT</td>
+</tr>
+<tr>
+<td>每 6 CT 恢復 3、6、9 HP</td>
+<td><a href="/black-matrix-cross-guide/latents/#l47" class="ref ref-sweapon">札倫</a>、<a href="/black-matrix-cross-guide/latents/#l48" class="ref ref-sweapon">薩布魯斯</a>、<a href="/black-matrix-cross-guide/latents/#l49" class="ref ref-sweapon">札爾布里斯</a></td>
+<td>常駐</td>
+</tr>
+</tbody></table></div>
+<p>HP 剩三分之一以下時會進入瀕死，攻擊力降為八成，也不能發動鎧召喚。<span class="conf conf-Am">依程式分析</span> 選用<a href="/black-matrix-cross-guide/latents/#l45" class="ref ref-sweapon">巴拉姆</a>可以不受瀕死影響。</p>
+</div>  <p class="meta"><span>可信度：<span class="conf conf-A">遊戲資料</span></span><span>來源：遊戲本體、遊戲內文字、模擬器實測</span><a href="/black-matrix-cross-guide/about/">可信度說明</a></p>  </main> </div> <footer class="foot"><div class="in"> <p>本站是非官方、非營利的愛好者作品，不收費、不放廣告。《ブラックマトリクス クロス》的著作權屬原權利人所有。</p> <p>數值以日文原版光碟為準，譯名取自中文化專案（版本 <a href="/black-matrix-cross-guide/about/">說明</a>）。 · <a href="/black-matrix-cross-guide/minigames/">小遊戲</a> · <a href="/black-matrix-cross-guide/checklist/">收集紀錄</a> · <a href="/black-matrix-cross-guide/about/">關於本站</a></p> </div></footer> <dialog id="search" aria-label="搜尋"><div class="in"><h2>搜尋</h2> <input class="search-in" type="search" placeholder="中文、日文名稱都可以，例如：露比露比、ミニグレイブ" aria-label="搜尋關鍵字" autocomplete="off"> <ul class="hits"></ul><p class="count" role="status"></p></div></dialog> <dialog id="settings" aria-label="設定"><div class="in"><h2>設定</h2><div class="set"> <fieldset><legend>劇透</legend><label><input type="radio" name="spoiler" value="hide">隱藏</label><label><input type="radio" name="spoiler" value="show">全部顯示</label><p>包含角色身分、結局與第十一章之後的內容。預設隱藏，會以「劇透」標示取代。</p></fieldset> <fieldset><legend>難度</legend><label><input type="radio" name="diff" value="nor">NORMAL</label><label><input type="radio" name="diff" value="adv">ADVANCED</label><p>影響敵人能力與自由戰鬥經驗值的顯示。</p></fieldset> <fieldset><legend>我的主人</legend><label><input type="radio" name="master" value="">不指定</label><label><input type="radio" name="master" value="多米娜">多米娜</label><label><input type="radio" name="master" value="普莉卡">普莉卡</label><label><input type="radio" name="master" value="克蕾珠">克蕾珠</label><label><input type="radio" name="master" value="米雪特">米雪特</label><label><input type="radio" name="master" value="普拉哈">普拉哈</label><label><input type="radio" name="master" value="零">零</label><p>選定後，與你的主人無關的加入條件會變淡。</p></fieldset> <fieldset><legend>外觀</legend><label><input type="radio" name="theme" value="dark">深色</label><label><input type="radio" name="theme" value="light">淺色</label></fieldset> </div><p><button class="btn" type="button" data-close>關閉</button></p></div></dialog> <dialog id="menu" aria-label="選單"><div class="in"><h2>選單</h2><ul class="menu-list"><li><a href="/black-matrix-cross-guide/beginner/">新手入門</a></li><li><a href="/black-matrix-cross-guide/walkthrough/">流程攻略</a></li><li><a href="/black-matrix-cross-guide/system/">系統解說</a></li><li><a href="/black-matrix-cross-guide/characters/">角色</a></li><li><a href="/black-matrix-cross-guide/database/">圖鑑</a></li><li><a href="/black-matrix-cross-guide/weapons/">武器</a></li><li><a href="/black-matrix-cross-guide/armors/">防具</a></li><li><a href="/black-matrix-cross-guide/accessories/">飾品</a></li><li><a href="/black-matrix-cross-guide/items/">道具</a></li><li><a href="/black-matrix-cross-guide/magic/">魔法</a></li><li><a href="/black-matrix-cross-guide/latents/">潛在能力</a></li><li><a href="/black-matrix-cross-guide/summons/">鎧召喚</a></li><li><a href="/black-matrix-cross-guide/enemies/">敵人</a></li><li><a href="/black-matrix-cross-guide/shops/">商店</a></li><li><a href="/black-matrix-cross-guide/free-battle/">自由戰鬥掉落</a></li><li><a href="/black-matrix-cross-guide/ranks/">評價獎勵</a></li><li><a href="/black-matrix-cross-guide/routes/">分支與結局</a></li><li><a href="/black-matrix-cross-guide/recruits/">夥伴加入條件</a></li><li><a href="/black-matrix-cross-guide/missable/">容易錯過的要素</a></li><li><a href="/black-matrix-cross-guide/endings/">結局</a></li><li><a href="/black-matrix-cross-guide/world/">世界觀</a></li><li><a href="/black-matrix-cross-guide/minigames/">小遊戲</a></li><li><a href="/black-matrix-cross-guide/checklist/">收集紀錄</a></li><li><a href="/black-matrix-cross-guide/about/">關於本站</a></li></ul><p><button class="btn" type="button" data-close>關閉</button></p></div></dialog><script type="module" src="/black-matrix-cross-guide/_astro/Base.astro_astro_type_script_index_0_lang.BfFWvV9H.js"></script> </body></html>
