@@ -1,0 +1,160 @@
+<!DOCTYPE html><html lang="zh-Hant-TW" data-theme="dark" data-spoiler="hide" data-diff="nor"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>回合與行動力｜正邪幻想史 BLACK/MATRIX CROSS 攻略百科</title><meta name="description" content="移動、攻擊、魔法、蓄血各花多少行動力，指令時間怎麼計算。"><link rel="icon" href="/black-matrix-cross-guide/favicon.svg" type="image/svg+xml"><script>
+(function(){var h=document.documentElement,g=function(k){try{return localStorage.getItem('bmx.'+k)}catch(e){return null}};
+h.dataset.theme=g('theme')||'dark';h.dataset.spoiler=g('spoiler')||'hide';h.dataset.diff=g('diff')||'nor';h.dataset.master=g('master')||''})();
+</script><link rel="stylesheet" href="/black-matrix-cross-guide/_astro/Base.CbOK8Hmf.css"></head> <body data-base="/black-matrix-cross-guide/"> <a class="skip" href="#main">跳到內容</a> <header class="top"><div class="in"> <a class="brand" href="/black-matrix-cross-guide/"><b>正邪幻想史</b><span>BLACK<i>/</i>MATRIX CROSS</span></a> <nav aria-label="主選單"><a href="/black-matrix-cross-guide/beginner/">新手入門</a><a href="/black-matrix-cross-guide/walkthrough/">流程攻略</a><a href="/black-matrix-cross-guide/system/" aria-current="page">系統解說</a><a href="/black-matrix-cross-guide/characters/">角色</a><a href="/black-matrix-cross-guide/database/">圖鑑</a><a href="/black-matrix-cross-guide/routes/">分支與結局</a><a href="/black-matrix-cross-guide/world/">世界觀</a></nav> <span class="sp1"></span> <button class="btn" type="button" data-open="search">搜尋</button> <button class="btn" type="button" data-open="settings">設定</button> <button class="btn menu-btn" type="button" data-open="menu">選單</button> </div></header> <div class="wrap side"> <aside class="sidebar" aria-label="本區目錄"><h2>系統解說</h2><ul><li><a href="/black-matrix-cross-guide/system/turn/" aria-current="page">回合與行動力</a></li><li><a href="/black-matrix-cross-guide/system/combat/">傷害計算</a></li><li><a href="/black-matrix-cross-guide/system/magic/">魔法與律動</a></li><li><a href="/black-matrix-cross-guide/system/latent/">潛在能力與三種「血」</a></li><li><a href="/black-matrix-cross-guide/system/swap/">武器交換</a></li><li><a href="/black-matrix-cross-guide/system/growth/">升級與成長</a></li><li><a href="/black-matrix-cross-guide/system/rank/">評價</a></li><li><a href="/black-matrix-cross-guide/system/death/">陣亡與消滅</a></li><li><a href="/black-matrix-cross-guide/system/armor/">鎧召喚的用法</a></li><li><a href="/black-matrix-cross-guide/system/free/">自由戰鬥</a></li><li><a href="/black-matrix-cross-guide/system/difficulty/">難度差異</a></li></ul></aside> <main id="main"> <p class="crumb"><a href="/black-matrix-cross-guide/">首頁</a> › <a href="/black-matrix-cross-guide/system/">系統解說</a></p>  <h1>回合與行動力</h1> <p class="lead">移動、攻擊、魔法、蓄血各花多少行動力，指令時間怎麼計算。</p> <ul class="chips" aria-label="本頁目錄"><li><a href="#回合數-TURN">回合數（TURN）</a></li><li><a href="#指令時間-CT">指令時間（CT）</a></li><li><a href="#控制區域-ZOC">控制區域（ZOC）</a></li><li><a href="#待機型">待機型</a></li></ul> <div class="prose"><p>每個單位每回合有 2 點行動力，可以移動一次、攻擊或施法一次，另外還能使用一次道具。先移動或先攻擊都可以。</p>
+<figure class="shot clip"><div class="scr"><img src="/black-matrix-cross-guide/images/clips/move.webp" data-anim="/black-matrix-cross-guide/images/clips/move-anim.webp" width="320" height="240" loading="lazy" alt="選擇移動後，藍色格子是可以走到的範圍"></div><figcaption>移動：藍色格子是走得到的範圍，選定後單位就會走過去。</figcaption></figure><div class="tw"><table>
+<thead>
+<tr>
+<th>行動</th>
+<th>行動力</th>
+<th>備註</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>移動</td>
+<td>1</td>
+<td>取消移動會退回</td>
+</tr>
+<tr>
+<td>攻擊、潛在能力、魔法</td>
+<td>1</td>
+<td>潛在能力與魔法另耗 BP</td>
+</tr>
+<tr>
+<td>蓄血</td>
+<td>2</td>
+<td>必須在移動或攻擊之前使用，用了就不能再移動或攻擊</td>
+</tr>
+<tr>
+<td>鎧召喚</td>
+<td>合計 6 以上</td>
+<td>由周圍友軍一起負擔，見<a href="/black-matrix-cross-guide/summons/" class="ref ref-page">鎧召喚</a></td>
+</tr>
+<tr>
+<td>道具</td>
+<td>—</td>
+<td>每回合一次</td>
+</tr>
+</tbody></table></div>
+<h2 id="回合數-TURN">回合數（TURN）</h2>
+<p>按 START 開啟選單，下方會顯示 TURN 與 CT。<strong>TURN 在每次換邊時加 1</strong>，不是雙方都行動完才加 1。</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>先攻</th>
+<th>我方行動時的 TURN</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>我方</td>
+<td>1、3、5、7……</td>
+</tr>
+<tr>
+<td>敵方</td>
+<td>2、4、6、8……</td>
+</tr>
+</tbody></table></div>
+<p>所以「TURN 15 以內」在我方先攻時是第 8 次行動以內，敵方先攻時只到第 7 次，實際時間約為字面的一半。本站寫到回合條件時，都會附上我方的行動次數。</p>
+<figure class="shot clip"><div class="scr"><img src="/black-matrix-cross-guide/images/clips/turn.webp" data-anim="/black-matrix-cross-guide/images/clips/turn-anim.webp" width="320" height="240" loading="lazy" alt="結束回合後換敵方行動，畫面顯示 ENEMY TURN"></div><figcaption>START 選單會顯示 TURN、CT 與儲存的血量。結束回合後就換敵方，TURN 立刻加 1。</figcaption></figure><h2 id="指令時間-CT">指令時間（CT）</h2>
+<p>移動、攻擊（含潛在能力）、魔法、道具、蓄血、鎧召喚，每做一次 CT 就加 1；換邊時也加 1。</p>
+<p>CT 影響三件事：</p>
+<ul>
+<li><strong>律動</strong>：每加 1 CT，時刻前進 1 小時，魔法威力跟著改變。見<a href="/black-matrix-cross-guide/system/magic/">魔法與律動</a>。</li>
+<li><strong>狀態持續時間</strong>：中毒、睡眠、輔助效果都以 CT 計算，不是回合。</li>
+<li><strong>評價</strong>：多數劇情戰鬥有 CT 門檻，超過只影響評價，不會戰敗。多餘的移動也會累積 CT，見<a href="/black-matrix-cross-guide/system/rank/">評價</a>。</li>
+</ul>
+<aside class="box tip"><p class="box-t">省 CT 的作法</p><p>不需要的單位就不要移動。出戰人數越多，每回合花掉的 CT 越多，容易超過門檻。</p>
+</aside><h2 id="控制區域-ZOC">控制區域（ZOC）</h2>
+<p>單位會影響周圍格的通行，敵人擋在通道上時無法直接穿過，因此可以讓耐打的單位堵住窄路，保護後排。潛在能力<a href="/black-matrix-cross-guide/latents/#l28" class="ref ref-sweapon">丹塔利翁</a>能讓目標的 ZOC 失效 24 CT。影響的格數與移動力懲罰沒有寫在遊戲說明中。<span class="conf conf-D">待查證</span></p>
+<h2 id="待機型">待機型</h2>
+<p>待機型決定被攻擊時的反應，<strong>隨時可以更換</strong>，敵方回合也可以按 × 鍵切換。</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>待機型</th>
+<th>被攻擊時</th>
+<th>適合</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>防禦</td>
+<td>傷害變成 75%，VIT 遠高於對方時可能完全擋下</td>
+<td>擋在前面的單位</td>
+</tr>
+<tr>
+<td>迴避</td>
+<td>成功則不受傷，失敗則受到 1.5 倍傷害</td>
+<td>DEX 明顯高於對方時</td>
+</tr>
+<tr>
+<td>反擊</td>
+<td>照常受傷，並以通常攻擊還擊</td>
+<td>HP 充足的攻擊手</td>
+</tr>
+</tbody></table></div>
+<h3 id="迴避率">迴避率</h3>
+<p><strong>多數情況用防禦型比較划算。</strong> 迴避失敗要受 1.5 倍傷害，換算下來，迴避率要超過 50%，平均傷害才會比防禦型的 75% 低。只有從正面被攻擊，而且自己的 DEX 超過對方的 3 倍，才做得到。</p>
+<p>迴避率＝方位係數 × 守方 DEX ÷（攻方 DEX＋守方 DEX），換成百分比後小數捨去。方位係數是正面 0.67、側面 0.5、背面 0.33。</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>守方 DEX 是攻方的</th>
+<th>正面</th>
+<th>側面</th>
+<th>背面</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>0.5 倍</td>
+<td>22%</td>
+<td>16%</td>
+<td>11%</td>
+</tr>
+<tr>
+<td>1 倍</td>
+<td>33%</td>
+<td>25%</td>
+<td>16%</td>
+</tr>
+<tr>
+<td>1.5 倍</td>
+<td>40%</td>
+<td>30%</td>
+<td>19%</td>
+</tr>
+<tr>
+<td>2 倍</td>
+<td>44%</td>
+<td>33%</td>
+<td>22%</td>
+</tr>
+<tr>
+<td>3 倍</td>
+<td>50%</td>
+<td>37%</td>
+<td>24%</td>
+</tr>
+<tr>
+<td>5 倍</td>
+<td>55%</td>
+<td>41%</td>
+<td>27%</td>
+</tr>
+<tr>
+<td>上限</td>
+<td>66%</td>
+<td>49%</td>
+<td>32%</td>
+</tr>
+</tbody></table></div>
+<ul>
+<li>DEX 包含裝備與<a href="/black-matrix-cross-guide/system/combat/">熟練度</a>的加成，與等級、STR、武器種類無關。</li>
+<li>側面與背面的迴避率到不了 50%，被包圍時不要用迴避型。</li>
+<li>迴避型只對武器攻擊有用，攻擊魔法的傷害不看待機型。<span class="conf conf-Am">依程式分析</span></li>
+<li><a href="/black-matrix-cross-guide/latents/#l10" class="ref ref-sweapon">艾什瑪</a>無視待機型，無法迴避。<a href="/black-matrix-cross-guide/latents/#l18" class="ref ref-sweapon">札羅比</a>與<a href="/black-matrix-cross-guide/latents/#l19" class="ref ref-sweapon">巴利薩爾岡</a>就算迴避成功，追加的傷害還是會打中。<span class="conf conf-Am">依程式分析</span></li>
+<li>敵人在自己的回合被你還擊時，待機型不生效，不會迴避也不會減傷。<span class="conf conf-Am">依程式分析</span></li>
+</ul>
+<p>以遊戲自己的函式與亂數，每種條件重複攻擊 1,500 次，共 24 種條件，統計結果與公式相差都在 2.5 個百分點以內。</p>
+<h3 id="防禦型何時能完全擋下">防禦型何時能完全擋下</h3>
+<p>要同時符合兩項：自己的 VIT 高於對方攻擊值的 1.6 倍，DEX 高於對方的 1.3 倍。這時有「守方 DEX ÷（攻方 DEX＋3 × 守方 DEX）」的機率不受傷，大約是 26%～33%。攻擊值的算法見<a href="/black-matrix-cross-guide/system/combat/">傷害計算</a>。</p>
+</div>  <p class="meta"><span>可信度：<span class="conf conf-A">遊戲資料</span></span><span>來源：遊戲本體、遊戲內文字、模擬器實測</span><a href="/black-matrix-cross-guide/about/">可信度說明</a></p>  </main> </div> <footer class="foot"><div class="in"> <p>本站是非官方、非營利的愛好者作品，不收費、不放廣告。《ブラックマトリクス クロス》的著作權屬原權利人所有。</p> <p>數值以日文原版光碟為準，譯名取自中文化專案（版本 <a href="/black-matrix-cross-guide/about/">說明</a>）。 · <a href="/black-matrix-cross-guide/minigames/">小遊戲</a> · <a href="/black-matrix-cross-guide/checklist/">收集紀錄</a> · <a href="/black-matrix-cross-guide/about/">關於本站</a></p> </div></footer> <dialog id="search" aria-label="搜尋"><div class="in"><h2>搜尋</h2> <input class="search-in" type="search" placeholder="中文、日文名稱都可以，例如：露比露比、ミニグレイブ" aria-label="搜尋關鍵字" autocomplete="off"> <ul class="hits"></ul><p class="count" role="status"></p></div></dialog> <dialog id="settings" aria-label="設定"><div class="in"><h2>設定</h2><div class="set"> <fieldset><legend>劇透</legend><label><input type="radio" name="spoiler" value="hide">隱藏</label><label><input type="radio" name="spoiler" value="show">全部顯示</label><p>包含角色身分、結局與第十一章之後的內容。預設隱藏，會以「劇透」標示取代。</p></fieldset> <fieldset><legend>難度</legend><label><input type="radio" name="diff" value="nor">NORMAL</label><label><input type="radio" name="diff" value="adv">ADVANCED</label><p>影響敵人能力與自由戰鬥經驗值的顯示。</p></fieldset> <fieldset><legend>我的主人</legend><label><input type="radio" name="master" value="">不指定</label><label><input type="radio" name="master" value="多米娜">多米娜</label><label><input type="radio" name="master" value="普莉卡">普莉卡</label><label><input type="radio" name="master" value="克蕾珠">克蕾珠</label><label><input type="radio" name="master" value="米雪特">米雪特</label><label><input type="radio" name="master" value="普拉哈">普拉哈</label><label><input type="radio" name="master" value="零">零</label><p>選定後，與你的主人無關的加入條件會變淡。</p></fieldset> <fieldset><legend>外觀</legend><label><input type="radio" name="theme" value="dark">深色</label><label><input type="radio" name="theme" value="light">淺色</label></fieldset> </div><p><button class="btn" type="button" data-close>關閉</button></p></div></dialog> <dialog id="menu" aria-label="選單"><div class="in"><h2>選單</h2><ul class="menu-list"><li><a href="/black-matrix-cross-guide/beginner/">新手入門</a></li><li><a href="/black-matrix-cross-guide/walkthrough/">流程攻略</a></li><li><a href="/black-matrix-cross-guide/system/">系統解說</a></li><li><a href="/black-matrix-cross-guide/characters/">角色</a></li><li><a href="/black-matrix-cross-guide/database/">圖鑑</a></li><li><a href="/black-matrix-cross-guide/weapons/">武器</a></li><li><a href="/black-matrix-cross-guide/armors/">防具</a></li><li><a href="/black-matrix-cross-guide/accessories/">飾品</a></li><li><a href="/black-matrix-cross-guide/items/">道具</a></li><li><a href="/black-matrix-cross-guide/magic/">魔法</a></li><li><a href="/black-matrix-cross-guide/latents/">潛在能力</a></li><li><a href="/black-matrix-cross-guide/summons/">鎧召喚</a></li><li><a href="/black-matrix-cross-guide/enemies/">敵人</a></li><li><a href="/black-matrix-cross-guide/shops/">商店</a></li><li><a href="/black-matrix-cross-guide/free-battle/">自由戰鬥掉落</a></li><li><a href="/black-matrix-cross-guide/ranks/">評價獎勵</a></li><li><a href="/black-matrix-cross-guide/routes/">分支與結局</a></li><li><a href="/black-matrix-cross-guide/recruits/">夥伴加入條件</a></li><li><a href="/black-matrix-cross-guide/missable/">容易錯過的要素</a></li><li><a href="/black-matrix-cross-guide/endings/">結局</a></li><li><a href="/black-matrix-cross-guide/world/">世界觀</a></li><li><a href="/black-matrix-cross-guide/minigames/">小遊戲</a></li><li><a href="/black-matrix-cross-guide/checklist/">收集紀錄</a></li><li><a href="/black-matrix-cross-guide/about/">關於本站</a></li></ul><p><button class="btn" type="button" data-close>關閉</button></p></div></dialog><script type="module" src="/black-matrix-cross-guide/_astro/Base.astro_astro_type_script_index_0_lang.BfFWvV9H.js"></script> </body></html>
